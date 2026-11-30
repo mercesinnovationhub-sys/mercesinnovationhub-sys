@@ -2,7 +2,7 @@
 
 # Merces Innovation Hub
 
-**Advanced Research & AI Engineering — do conceito ao circuito, com IA**
+**Advanced Research & AI Engineering — do conceito ao circuito, com inteligência artificial**
 
 </div>
 
@@ -11,11 +11,10 @@ Esta é a conta técnica da **Merces Innovation Hub**. Administra a organizaçã
 
 ### O que fazemos
 
-- **Circuit Sage:** plataforma multi-agente de projeto eletrónico — do pedido em linguagem natural ao cálculo
-  verificado, ao esquema e à placa no KiCad, à simulação SPICE e ao relatório técnico. Conversores de potência,
-  circuitos analógicos e memórias DDR4/DDR5.
-- **Serviços de engenharia:** layout de PCB, desenho técnico e CAD, modelação 3D, engenharia reversa e protótipos.
+**Circuit Sage 4.0** — a plataforma de engenharia eletrónica com mais de 90 agentes de IA que as empresas licenciam
+para executar o fluxo completo de design, do requisito ao relatório técnico que prova que o circuito funciona.
+[Ver os planos](https://mercesinnovationhub.com/#pricing)
 
 ### Contacto
 
-[mercesinnovationhub.com](https://mercesinnovationhub.com) · [LinkedIn](https://www.linkedin.com/company/mercesinnovationhub) · [YouTube](https://youtube.com/@MercesInnovationHub)
+[mercesinnovationhub.com](https://mercesinnovationhub.com) · [Contactar vendas](https://mercesinnovationhub.com/contacts.html) · [LinkedIn](https://www.linkedin.com/company/mercesinnovationhub)
